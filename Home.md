@@ -1,4 +1,4 @@
-This Wiki is created to share/publish my research topics copied below: 
+This Wiki has been established to disseminate and share the research topics listed below:
 
 * Database Systems 
 * Open Source Software 
