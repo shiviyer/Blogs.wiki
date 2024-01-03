@@ -36,3 +36,5 @@ Troubleshooting memory-intensive queries in PostgreSQL involves identifying quer
    - Run `VACUUM`, `ANALYZE`, and `REINDEX` regularly to maintain database performance.
 
 By systematically analyzing and optimizing the queries and server configuration, you can mitigate issues related to memory-intensive queries in PostgreSQL.
+
+Source: https://minervadb.xyz/the-possible-reason-why-you-see-lwlocktranche-buffer_mapping-wait-event-in-postgresql/
