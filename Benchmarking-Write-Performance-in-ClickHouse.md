@@ -80,6 +80,6 @@ if __name__ == "__main__":
 - ClickHouse Server: Ensure the ClickHouse server is running and accessible from where the script is executed.
 - Table Schema: Modify the table name and schema in the script to match your actual ClickHouse setup.
 
-This script provides a basic framework for benchmarking the write performance of ClickHouse. You can modify and extend it based on your specific requirements and database schema.
+
 
 Source: https://chistadata.com/blog/ 
