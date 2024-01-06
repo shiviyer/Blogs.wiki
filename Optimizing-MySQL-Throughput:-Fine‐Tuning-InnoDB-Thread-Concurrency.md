@@ -58,4 +58,6 @@ If the performance does not improve or degrades, you may need to adjust the **`i
 
 The **`innodb_thread_concurrency`** setting is just one of many options available to tune InnoDB performance. It should be used as part of a comprehensive performance tuning strategy that takes into account the specific hardware and workload of your MySQL server. Regular monitoring and incremental adjustments are crucial for finding the most effective configuration.
 
-Source: https://minervadb.xyz/blog/
+_Source: https://minervadb.xyz/blog/_
+
+_You can also read: https://minervadb.xyz/how-to-configure-the-number-of-background-innodb-i-o-threads-in-mysql-8-for-performance/ _
