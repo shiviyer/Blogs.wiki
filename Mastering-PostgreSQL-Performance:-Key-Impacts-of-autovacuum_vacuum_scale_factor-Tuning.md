@@ -8,4 +8,11 @@ Misconfiguration of `autovacuum_vacuum_scale_factor` in PostgreSQL can significa
 3. **Impact on Query Planning**:
     - Ineffective vacuuming due to misconfigured `autovacuum_vacuum_scale_factor` can result in outdated table statistics. The PostgreSQL query planner relies on these statistics to make decisions. Outdated stats can lead to inefficient query plans, thus adversely affecting query performance.
 
+
 In summary, the `autovacuum_vacuum_scale_factor` needs to be carefully configured to strike a balance between preventing table bloat and avoiding excessive vacuuming overhead. The optimal setting often depends on the specific use case, data change rate, and database workload. Regular monitoring and adjustment are recommended to maintain optimal database performance.
+
+More about PostgreSQL in MinervaDB Blogs: 
+
+* https://minervadb.xyz/how-to-identify-and-tune-postgresql-performance-issues-using-wait-events/
+* https://minervadb.xyz/understanding-queue-waits-in-postgresql/
+* https://minervadb.xyz/comparing-storage-mechanisms-oracles-pctfree-pctused-and-row-migration-vs-postgresqls-mvcc-and-tuple-management/ 
