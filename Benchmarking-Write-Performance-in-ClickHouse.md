@@ -83,3 +83,17 @@ if __name__ == "__main__":
 
 
 Source: https://chistadata.com/blog/ 
+
+
+## More blogs: 
+
+* [How to Set Up Synchronous Replication in PostgreSQL 16: An Easy Guide](https://shiviyer.hashnode.dev/how-to-set-up-synchronous-replication-in-postgresql-16-an-easy-guide)
+
+* [How to Use BigQuery and Linear Regression for Better Consumer Banking Marketing: A Step-by-Step Guide](https://shiviyer.hashnode.dev/how-to-use-bigquery-and-linear-regression-for-better-consumer-banking-marketing-a-step-by-step-guide)
+
+* [How to tune bgwriter_lru_maxpages in PostgreSQL for performance?](https://shiviyer.hashnode.dev/how-to-tune-bgwriterlrumaxpages-in-postgresql-for-performance)
+
+* [Mastering Time-Series Analysis in PostgreSQL with the DATE_BUCKET Function](https://shiviyer.hashnode.dev/mastering-time-series-analysis-in-postgresql-with-the-datebucket-function)
+
+
+
